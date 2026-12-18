@@ -1,0 +1,12 @@
+{
+  "name": "e-boutique-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Boutique e-commerce de démonstration, responsive et personnalisable.",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "preview": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
